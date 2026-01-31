@@ -1,0 +1,6 @@
+<?php
+include '../koneksi.php';
+$id = $_GET['id'];
+
+mysqli_query($koneksi, "DELETE FROM buku_mapel WHERE id_mapel='$id'");
+header("Location: index.php");
